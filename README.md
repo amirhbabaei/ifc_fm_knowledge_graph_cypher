@@ -80,7 +80,20 @@ Users may substitute these placeholders with values from their own datasets to e
 
 ---
 
-
 ## Citation
 
-If you use this dataset in academic work, please cite the associated paper accordingly.
+If you use this dataset in academic work, please cite:
+
+Babaei Ravandi, A., & El-Diraby, T. (2026).  
+**Natural Language Querying of IFC-Based Facility Management Knowledge Graphs: A Comparative Evaluation of LLM Architectures.**  
+SSRN. https://doi.org/10.2139/ssrn.6251262
+
+```bibtex
+@article{babaei_ravandi_2026_ifc_kg,
+  title   = {Natural Language Querying of IFC-Based Facility Management Knowledge Graphs: A Comparative Evaluation of LLM Architectures},
+  author  = {Babaei Ravandi, Amirhossein and El-Diraby, Tamer},
+  year    = {2026},
+  journal = {SSRN},
+  doi     = {10.2139/ssrn.6251262},
+  url     = {https://ssrn.com/abstract=6251262}
+}
